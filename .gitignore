@@ -1,0 +1,17 @@
+# ThreatLens .gitignore
+# Arquivos e diretórios gerados durante a simulação que não devem ser versionados.
+
+# Arquivos de log e chaves
+keylog.txt
+encryption.key
+READ_ME_TO_RECOVER_YOUR_FILES.txt
+
+# Diretórios de teste
+test_files/
+
+# Dependências e arquivos de ambiente
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
