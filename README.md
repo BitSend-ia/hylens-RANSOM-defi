@@ -96,4 +96,4 @@ A verdadeira lição deste projeto reside na compreensão de como nos proteger. 
 
 1.  **Conscientização do Usuário:** A principal porta de entrada para Keyloggers e Ransomware é o *Phishing* ou a execução de anexos maliciosos. Treinamento contínuo é a defesa mais barata e eficaz.
 2.  **Princípio do Menor Privilégio (PoLP):** Limitar as permissões de usuários e aplicações. Um Ransomware só pode criptografar o que o usuário que o executa tem permissão para acessar.
-3.  **Patch Management:** Manter sistemas operacionais e softwares atualizados para corrigir vulnerabilidades conhecidas.
+3.  **Patch Management:** Manter sistemas operacionais e softwares atualizados para corrigir vulnerabilidades conhecidas.# hylens-RANSOM-defi
